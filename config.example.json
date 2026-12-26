@@ -1,0 +1,21 @@
+{
+  "canvas": [1920, 1080],
+  "fps": 25,
+  "background": "#F6F1E7",
+  "ink": "#253B39",
+  "accent": "#B53828",
+  "font": null,
+  "subtitle_top": 870,
+  "subtitle_size": 44,
+  "image_command": ["my-image-tool", "--prompt", "{prompt}", "--size", "{size}", "--out", "{out}"],
+  "image_parallel": 4,
+  "image_max_attempts": 2,
+  "image_timeout_seconds": 600,
+  "image_rate_limit_exit_code": 75,
+  "image_prompt_prefix": "",
+  "image_prompt_suffix": "",
+  "ffmpeg": "ffmpeg",
+  "ffprobe": "ffprobe",
+  "short_max_seconds": 179,
+  "short_cover_hold_max_seconds": 2.0
+}
